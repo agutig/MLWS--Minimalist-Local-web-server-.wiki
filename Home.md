@@ -1,6 +1,6 @@
 # Introduction
 
-This is a basic local web server that allows for file uploads and displays them on all devices connected to the same local network with access to a browser. Originally, I created it to enable my grandfather to easily view some PDFs on his TV, but it also helped me improve my cybersecurity and web knowledge for my college work. I published it publicly because it utilizes a strong foundation of technologies that should be included in all homemade or local servers.
+This is a basic local web server that allows for file uploads and displays them on all devices connected to the same local network with access to a browser. Originally, I created it to enable my grandfather to easily view some PDFs on his TV, but it also helped me improve my cybersecurity and web knowledge for my college work (im a beginner). I published it publicly because it utilizes a strong foundation of technologies that should be included in all homemade or local servers.
 
 This project was made using Node.js on the back end, while the client utilizes vanilla HTML, CSS, and JS. These are the strong points in terms of practicality and cybersecurity for this project:
 
@@ -17,8 +17,26 @@ This project was made using Node.js on the back end, while the client utilizes v
 * Avoid external libraries at the front: The project is made with vanilla HTML, CSS, and JS, avoiding extra libraries or frameworks to maximize machine compatibility and avoid broken dependencies over time. It only uses Forge.js for encryption and has the file locally stored.
 
 ## Future TODO:
-- Implement symmetric encryption to encrypt all the client-server comunications (its already a little bit done)
-- Include some cookies to renovate client-server verification in short time periods
+- Implement symmetric encryption to encrypt all the client-server comunications (its already a little bit done).
+- Include some cookies to renovate client-server verification in short time periods.
 - Add some extra error messages ,some are not included to proposely be as invisible as posible but for some others, its just a testing thing.
-- Add some extra style and animations to be more user-friendly
+- Add some extra style and animations to be more user-friendly.
+- Some text may be in spanish, i should fix that.
+- I didnt tested it on movile, i should probably make it more responsive.
+- Allow the user to delete files.
+
+
+# How to launch the server.
+
+1. Go to your terminal --> /back --> node server.js
+2. You can now access from your browser with "http://SERVER_IP:PORTCONFIGURED/" by default its configured on PORT 9000, so "http://SERVER_IP:9000/"
+It has two paths.
+
+- "/" --> Menu: it will display a menu with all the avaible files 
+
+- "/upload" --> Will give you access to uploading files
+
+![image](https://user-images.githubusercontent.com/43678645/229349304-287dec44-dd46-43ab-b56f-615c53a256cf.png)
+![image](https://user-images.githubusercontent.com/43678645/229349350-7a2b4007-8a82-4e49-be54-9b7fc1d6ec2a.png)
+
 
