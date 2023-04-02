@@ -57,30 +57,9 @@ It has two paths:**
 # How it works
 
 ## Front
-As mentioned before, it works dynamically. Its based on the empty.js, wich consist on a main "next()" function which is able to update the page to the next view. It just needs the url to the view and the **innerpassword**. This password is not visible for any user, its just part of the encriptation process, right now is a placeholder to implement the symetric implementation
+As mentioned before, it works dynamically. Its based on the empty.js, wich consist on a main "next()" function which is able to update the page to the next view. It just needs the url to the view and the **inner password**. This second password is not visible for any user, its just part of the encriptation process, right now is a placeholder to implement the symetric implementation.
 
-`function next(url,pswd){`
-    `const headers = new Headers();`
-    `headers.append('Authorization', pswd);`
-
-    `fetch(url, {`
-        `method: 'POST',`
-        `headers: headers,`
-        `body: ""`
-        `})`
-        `.then(response => response.text())`
-        `.then(response => {`
-            `response = JSON.parse(response)`
-            `document.body.innerHTML = response[0]`
-            `access_pswd = pswd`
-            `loadNewCss(response[1])`
-            `loadNewjs(response[2])`
-        `})`
-        `.catch(error => {`
-            `console.log("error")`
-        `});`}`
-
-
+![image](https://user-images.githubusercontent.com/43678645/229354303-8b778e34-3a08-407a-8222-2fe51e44ba5c.png)
 
 
 
