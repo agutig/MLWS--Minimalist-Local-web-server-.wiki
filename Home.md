@@ -61,5 +61,13 @@ As mentioned before, it works dynamically. Its based on the empty.js, wich consi
 
 ![image](https://user-images.githubusercontent.com/43678645/229354303-8b778e34-3a08-407a-8222-2fe51e44ba5c.png)
 
+## Back
+All is managed in this four files:
 
+![image](https://user-images.githubusercontent.com/43678645/229354414-5ec6ade7-ff6f-4730-b586-be24995d2786.png)
+
+- server.js :Manages all the server petitions
+- serverCryptoUtils : Its a module that contains all the key cryptography functions
+- storaheUtils: Its a module that manages all the storage.
+- utils: Just contais a function to console.log the headers recived in each petition
 
