@@ -38,8 +38,10 @@ This project was made using Node.js on the back end, while the client utilizes v
     * lock_view: if true, will ask the user to authentificate with the password  
 
 **2. Go to your terminal --> /back --> node server.js** 
-**3. You can now access from your browser with "http://SERVER_IP:PORTCONFIGURED/" by default its configured on PORT 9000, so "http://SERVER_IP:9000/"
-It has two paths.** 
+
+
+**3. You can now access from your browser with "http://SERVER_IP:PORTCONFIGURED/" by default its configured on PORT 9000, so "http://SERVER_IP:9000/".
+It has two paths:** 
 
 - "/" --> Menu: it will display a menu with all the avaible files 
 
@@ -51,6 +53,34 @@ It has two paths.**
 - "/upload" --> Will give you access to uploading files
 ![image](https://user-images.githubusercontent.com/43678645/229351015-ef099487-db17-4800-8355-b280cba0fd40.png)
 ![image](https://user-images.githubusercontent.com/43678645/229351095-0406513c-3dfe-4382-a834-644748c4a338.png)
+
+# How it works
+
+## Front
+As mentioned before, it works dynamically. Its based on the empty.js, wich consist on a main "next()" function which is able to update the page to the next view. It just needs the url to the view and the **innerpassword**. This password is not visible for any user, its just part of the encriptation process, right now is a placeholder to implement the symetric implementation
+
+`function next(url,pswd){`
+    `const headers = new Headers();`
+    `headers.append('Authorization', pswd);`
+
+    `fetch(url, {`
+        `method: 'POST',`
+        `headers: headers,`
+        `body: ""`
+        `})`
+        `.then(response => response.text())`
+        `.then(response => {`
+            `response = JSON.parse(response)`
+            `document.body.innerHTML = response[0]`
+            `access_pswd = pswd`
+            `loadNewCss(response[1])`
+            `loadNewjs(response[2])`
+        `})`
+        `.catch(error => {`
+            `console.log("error")`
+        `});`}`
+
+
 
 
 
