@@ -34,9 +34,14 @@ It has two paths.
 
 - "/" --> Menu: it will display a menu with all the avaible files 
 
-- "/upload" --> Will give you access to uploading files
+![image](https://user-images.githubusercontent.com/43678645/229351015-ef099487-db17-4800-8355-b280cba0fd40.png)
+![image](https://user-images.githubusercontent.com/43678645/229350952-ebcc1bf9-0a1f-45ac-8e8e-ee2eea377578.png)
+![image](https://user-images.githubusercontent.com/43678645/229350979-59225aeb-1369-4ec2-abca-cfe96fdc983a.png)
 
-![image](https://user-images.githubusercontent.com/43678645/229349304-287dec44-dd46-43ab-b56f-615c53a256cf.png)
-![image](https://user-images.githubusercontent.com/43678645/229349350-7a2b4007-8a82-4e49-be54-9b7fc1d6ec2a.png)
+
+- "/upload" --> Will give you access to uploading files
+![image](https://user-images.githubusercontent.com/43678645/229351015-ef099487-db17-4800-8355-b280cba0fd40.png)
+![image](https://user-images.githubusercontent.com/43678645/229351095-0406513c-3dfe-4382-a834-644748c4a338.png)
+
 
 
