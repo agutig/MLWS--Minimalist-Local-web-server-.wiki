@@ -1,6 +1,6 @@
 # Introduction
 
-This is a basic local web server that allows for file uploads and displays them on all devices connected to the same local network with access to a browser. Originally, I created it to enable my grandfather to easily view some PDFs on his TV, but it also helped me improve my cybersecurity and web knowledge for my college work (im a beginner). I published it publicly because it utilizes a strong foundation of technologies that should be included in all homemade or local servers.
+This is a basic local web server that allows for file uploads and displays them on all devices connected to the same local network with access to a browser. Originally, I created it to enable my grandfather to easily view some PDFs on his TV, but it also helped me improve my cybersecurity and web knowledge for my college work (im a beginner and i rushed the proyect because the lack of my free time). I published it publicly because it utilizes a strong foundation of technologies that should be included in all homemade or local servers.
 
 This project was made using Node.js on the back end, while the client utilizes vanilla HTML, CSS, and JS. These are the strong points in terms of practicality and cybersecurity for this project:
 
