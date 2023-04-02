@@ -4,17 +4,17 @@ This is a basic local web server that allows for file uploads and displays them 
 
 This project was made using Node.js on the back end, while the client utilizes vanilla HTML, CSS, and JS. These are the strong points in terms of practicality and cybersecurity for this project:
 
-* Local Only: The server is configured to only listen to Ethernet petitions, which means that only machines connected to the same network (i.e., connected to the same Wi-Fi) can access the application. For external users, it will be completely invisible. However, note that if someone knows your local IP address, they can falsify their identity to be part of your network. While this is rare, it can happen if someone with malicious intent is stalking you. That's why the project follows the next point
+* **Local Only**: The server is configured to only listen to Ethernet petitions, which means that only machines connected to the same network (i.e., connected to the same Wi-Fi) can access the application. For external users, it will be completely invisible. However, note that if someone knows your local IP address, they can falsify their identity to be part of your network. While this is rare, it can happen if someone with malicious intent is stalking you. That's why the project follows the next point
 
-* Password + asymmetric encryption: The first step of the application is to request password verification, which can be configured from the config.json file. Since homemade servers don't have access to the HTTPS protocol, the password is encrypted with asymmetric encryption to protect it from "man-in-the-middle" attacks. The project uses the Forge.js library for this protection layer. Note that this is a slow but secure encryption system, so it's only used to protect the password. This means that files may be visible to a "man-in-the-middle" attacker, but they will not have access to upload anything to your machine.
+* **Password + asymmetric encryption**: The first step of the application is to request password verification, which can be configured from the config.json file. Since homemade servers don't have access to the HTTPS protocol, the password is encrypted with asymmetric encryption to protect it from "man-in-the-middle" attacks. The project uses the Forge.js library for this protection layer. Note that this is a slow but secure encryption system, so it's only used to protect the password. This means that files may be visible to a "man-in-the-middle" attacker, but they will not have access to upload anything to your machine.
 
 ![image](https://user-images.githubusercontent.com/43678645/229348556-0c4c933e-452a-4770-85bd-5c414f544ff5.png)
 
-* Dynamic html: All of the HTML is generated dynamically in an empty file, where it injects all the necessary HTML components following a framework structure. This means the web application follows a "state machine" dynamic that gives extra control to the server by not allowing the client to request specific files. There are only two URL paths: "/" for the file menu and "/upload" for the file uploader.
+* **Dynamic htm**l: All of the HTML is generated dynamically in an empty file, where it injects all the necessary HTML components following a framework structure. This means the web application follows a "state machine" dynamic that gives extra control to the server by not allowing the client to request specific files. There are only two URL paths: "/" for the file menu and "/upload" for the file uploader.
 
-* No cookies: Just live POST and GET petitions
+* **No cookies**: Just live POST and GET petitions
 
-* Avoid external libraries at the front: The project is made with vanilla HTML, CSS, and JS, avoiding extra libraries or frameworks to maximize machine compatibility and avoid broken dependencies over time. It only uses Forge.js for encryption and has the file locally stored.
+* **Avoid external libraries at the front**: The project is made with vanilla HTML, CSS, and JS, avoiding extra libraries or frameworks to maximize machine compatibility and avoid broken dependencies over time. It only uses Forge.js for encryption and has the file locally stored.
 
 ## Future TODO:
 - Implement symmetric encryption to encrypt all the client-server comunications (its already a little bit done).
@@ -28,9 +28,18 @@ This project was made using Node.js on the back end, while the client utilizes v
 
 # How to launch the server.
 
-1. Go to your terminal --> /back --> node server.js
-2. You can now access from your browser with "http://SERVER_IP:PORTCONFIGURED/" by default its configured on PORT 9000, so "http://SERVER_IP:9000/"
-It has two paths.
+**1. Configure the back-> config.json** 
+![image](https://user-images.githubusercontent.com/43678645/229352557-b95627e9-5a81-479b-8eaa-7003b0cd61ef.png)
+
+    * password: the password to autentificate an user.
+    * permited_files: The type of files that the server allows to acept (its verified by both server and front.
+    * max_size: Max size of the storage in MB.
+    * max_files: Max number of files able to store.
+    * lock_view: if true, will ask the user to authentificate with the password  
+
+**2. Go to your terminal --> /back --> node server.js** 
+**3. You can now access from your browser with "http://SERVER_IP:PORTCONFIGURED/" by default its configured on PORT 9000, so "http://SERVER_IP:9000/"
+It has two paths.** 
 
 - "/" --> Menu: it will display a menu with all the avaible files 
 
